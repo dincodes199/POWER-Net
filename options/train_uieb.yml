@@ -1,0 +1,21 @@
+# POWER-Net training on UIEB (recipe of the released checkpoint)
+GPU: [0]
+SEED: 4
+
+OPTIM:
+  BATCH: 8
+  EPOCHS: 200
+  LR_INITIAL: 2e-4
+  LR_MIN: 1e-6
+
+TRAINING:
+  MODEL_NAME: 'POWERNet_UIEB'
+  VAL_INTERVAL: 10
+  NUM_WORKS: 4
+  RESUME: False
+  TRAIN_PS: [256, 256]
+  VAL_PS: [256, 256]
+  TRAIN_DIR: './datasets/UIEB/train_data'   # contains input/ and target/
+  VAL_DIR: './datasets/UIEB/val_data'       # contains input/ and target/
+  SAVE_DIR: 'checkpoints'
+  SAVE_EVERY_VAL: False
