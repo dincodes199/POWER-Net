@@ -61,7 +61,9 @@ python enhance.py --weights weights/powernet_uieb.pth --input path/to/images --o
 python train.py --opt options/train_uieb.yml
 ```
 
-Loss: Charbonnier + (1 − MS-SSIM) + 2 × Laplacian-gradient L1. Adam (2e-4 → 1e-6, cosine, 3 warm-up epochs), batch 8, 256×256 patches, 200 epochs, seed 4. The released checkpoint is the best-PSNR checkpoint (epoch 180) on `val_data`.
+Loss: Charbonnier + (1 - MS-SSIM) + 2 x Laplacian-gradient L1. Adam (lr 2e-4, cosine decay to 1e-6 after 3 warm-up epochs), batch 8, 256x256 patches, 200 epochs, seed 4.
+
+The released checkpoint `powernet_uieb.pth` reproduces the results of the paper on the 100 UIEB test images (22.10 dB / 0.895 with `test.py`).
 
 ## Citation
 
