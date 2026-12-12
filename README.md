@@ -2,6 +2,8 @@
 
 Official PyTorch implementation of **POWER-Net** (IEEE ICIP 2026 Workshop, CVUIA).
 
+The paper will appear in the IEEE Xplore ICIP 2026 Workshop Proceedings; the link will be added here once it is online.
+
 POWER-Net combines a parameter-free physics front-end with a lightweight residual refiner:
 
 1. **ChromaDepth** – a zero-parameter depth proxy from the channel range, smoothed by a luminance-guided filter.
